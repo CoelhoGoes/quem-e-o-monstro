@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "quem-e-o-monstro-8741",
+          "appId": "1:123891927308:android:54c14490c7deea2a076129",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "quem-e-o-monstro-8741",
+          "configurations": {
+            "android": "1:123891927308:android:54c14490c7deea2a076129"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

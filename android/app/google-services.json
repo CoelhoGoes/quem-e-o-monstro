@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "123891927308",
+    "project_id": "quem-e-o-monstro-8741",
+    "storage_bucket": "quem-e-o-monstro-8741.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123891927308:android:54c14490c7deea2a076129",
+        "android_client_info": {
+          "package_name": "com.example.quem_e_o_monstro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0FgGbvV9-TD5SqZPZn4NiGiQrkkfh89w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
